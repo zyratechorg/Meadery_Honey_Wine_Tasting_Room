@@ -271,6 +271,7 @@ img {
     cursor: pointer;
     transition: var(--transition);
     border: none;
+    text-align: center;
 }
 
 .btn-primary {
@@ -932,9 +933,11 @@ footer {
         margin-right: auto;
     }
     .benefit-item {
-        justify-content: center;
+        justify-content: flex-start;
     }
     .benefit-list {
+        display: inline-block;
+        text-align: left;
         margin-bottom: 45px;
     }
 }
