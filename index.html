@@ -69,11 +69,6 @@
             color: #fff;
             text-align: center;
         }
-
-        .parallax-content h2 {
-            color: #fff;
-            font-size: 3.5rem;
-        }
     </style>
 </head>
 
@@ -169,40 +164,46 @@
     <!-- Artisan Features -->
     <section class="section-padding">
         <div class="container">
+            <div class="section-header text-center fade-up">
+                <span class="section-pre-title">Our Philosophy</span>
+                <h2 class="section-title">Crafted With Care</h2>
+                <p class="section-description">Every bottle of Nectar mead is made with a deep respect for raw
+                    ingredients, historical craftsmanship, and local apiaries.</p>
+            </div>
             <div class="row g-4">
                 <div class="col-lg-4">
-                    <div class="modern-feature-card fade-up">
-                        <div class="mb-4">
-                            <img src="assets/images/honey_source.png" alt="Single-Source Honey"
-                                class="img-fluid rounded-3 shadow-sm"
-                                style="width: 100%; height: 200px; object-fit: cover;">
+                    <div class="editorial-feature-item fade-up">
+                        <div class="feature-image-wrapper">
+                            <span class="feature-number">01</span>
+                            <img src="assets/images/honey_source.png" alt="Single-Source Honey" class="feature-image">
                         </div>
-                        <h3>Single-Source Honey</h3>
-                        <p class="text-muted">We partner with local apiaries to ensure every drop of honey carries the
+                        <h3 class="feature-title">Single-Source Honey</h3>
+                        <p class="feature-text">We partner with local apiaries to ensure every drop of honey carries the
                             unique terroir of our region.</p>
                     </div>
                 </div>
                 <div class="col-lg-4">
-                    <div class="modern-feature-card fade-up" style="transition-delay: 0.1s;">
-                        <div class="mb-4">
+                    <div class="editorial-feature-item fade-up" style="transition-delay: 0.1s;">
+                        <div class="feature-image-wrapper">
+                            <span class="feature-number">02</span>
                             <img src="assets/images/fermentation.png" alt="Traditional Fermentation"
-                                class="img-fluid rounded-3 shadow-sm"
-                                style="width: 100%; height: 200px; object-fit: cover;">
+                                class="feature-image">
                         </div>
-                        <h3>Traditional Fermentation</h3>
-                        <p class="text-muted">Using age-old techniques combined with modern precision to create meads of
+                        <h3 class="feature-title">Ancient Fermentation</h3>
+                        <p class="feature-text">Using age-old techniques combined with modern precision to create meads
+                            of
                             unparalleled depth.</p>
                     </div>
                 </div>
                 <div class="col-lg-4">
-                    <div class="modern-feature-card fade-up" style="transition-delay: 0.2s;">
-                        <div class="mb-4">
+                    <div class="editorial-feature-item fade-up" style="transition-delay: 0.2s;">
+                        <div class="feature-image-wrapper">
+                            <span class="feature-number">03</span>
                             <img src="assets/images/craftsmanship.png" alt="Premium Craftsmanship"
-                                class="img-fluid rounded-3 shadow-sm"
-                                style="width: 100%; height: 200px; object-fit: cover;">
+                                class="feature-image">
                         </div>
-                        <h3>Premium Craftsmanship</h3>
-                        <p class="text-muted">Every bottle is a labor of love, hand-bottled and wax-sealed for the
+                        <h3 class="feature-title">Premium Craftsmanship</h3>
+                        <p class="feature-text">Every bottle is a labor of love, hand-bottled and wax-sealed for the
                             ultimate collector's experience.</p>
                     </div>
                 </div>
@@ -210,12 +211,14 @@
         </div>
     </section>
 
-    <!-- Featured Mead Styles -->
     <section class="section-padding" style="background-color: rgba(217, 119, 6, 0.03);">
-        <div class="container text-center mb-5">
-            <h2 class="fade-up">Discover Our Styles</h2>
-            <p class="fade-up" style="max-width: 600px; margin: 0 auto;">From bone-dry traditionals to lush melomels,
-                explore the versatility of honey wine.</p>
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <span class="section-pre-title">Our Collection</span>
+                <h2 class="section-title">Discover Our Styles</h2>
+                <p class="section-description">From bone-dry traditionals to lush melomels, explore the versatility of
+                    honey wine.</p>
+            </div>
         </div>
         <div class="container">
             <div class="row g-4">
@@ -230,8 +233,11 @@
                             <a href="product-details.html">
                                 <h4 class="mb-2">The Traditionalist</h4>
                             </a>
-                            <p class="text-muted">Wildflower Honey | Dry</p>
-                            <span class="h5 color-accent">$32.00</span>
+                            <p class="text-muted mb-3">Wildflower Honey | Dry</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="h5 color-accent mb-0 fw-bold">$32.00</span>
+                                <a href="product-details.html" class="btn btn-primary btn-sm px-3">Shop Now</a>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -243,11 +249,14 @@
                                 alt="Melomel" class="bottle-image">
                         </div>
                         <div class="p-4 text-center">
-                            <a href="product-details.html">
+                            <a href="product-details-raspberry.html">
                                 <h4 class="mb-2">Wild Berry Melomel</h4>
                             </a>
-                            <p class="text-muted">Mountain Honey | Sweet</p>
-                            <span class="h5 color-accent">$38.00</span>
+                            <p class="text-muted mb-3">Mountain Honey | Sweet</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="h5 color-accent mb-0 fw-bold">$38.00</span>
+                                <a href="product-details-raspberry.html" class="btn btn-primary btn-sm px-3">Shop Now</a>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -258,32 +267,37 @@
                                 alt="Metheglin" class="bottle-image">
                         </div>
                         <div class="p-4 text-center">
-                            <a href="product-details.html">
+                            <a href="product-details-spiced.html">
                                 <h4 class="mb-2">Spiced Metheglin</h4>
                             </a>
-                            <p class="text-muted">Clover Honey | Semi-Sweet</p>
-                            <span class="h5 color-accent">$35.00</span>
+                            <p class="text-muted mb-3">Clover Honey | Semi-Sweet</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="h5 color-accent mb-0 fw-bold">$35.00</span>
+                                <a href="product-details-spiced.html" class="btn btn-primary btn-sm px-3">Shop Now</a>
+                            </div>
                         </div>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6">
                     <div class="bottle-card fade-up">
                         <div class="bottle-image-wrapper p-0">
-                            <img src="assets/images/golden_cyser.png"
-                                alt="Golden Cyser" class="bottle-image">
+                            <img src="assets/images/golden_cyser.png" alt="Golden Cyser" class="bottle-image">
                         </div>
                         <div class="p-4 text-center">
-                            <a href="product-details.html">
+                            <a href="product-details-cyser.html">
                                 <h4 class="mb-2">Golden Cyser</h4>
                             </a>
-                            <p class="text-muted">Apple & Honey | Crisp</p>
-                            <span class="h5 color-accent">$34.00</span>
+                            <p class="text-muted mb-3">Apple & Honey | Crisp</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="h5 color-accent mb-0 fw-bold">$34.00</span>
+                                <a href="product-details-cyser.html" class="btn btn-primary btn-sm px-3">Shop Now</a>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
             <div class="text-center mt-5">
-                <a href="bottle-shop.html" class="btn btn-outline fade-up">View Full Collection</a>
+                <a href="bottle-shop.html" class="btn btn-primary btn-lg px-5 fade-up">Shop Full Collection <i class="fas fa-arrow-right ms-2"></i></a>
             </div>
         </div>
     </section>
@@ -292,27 +306,34 @@
     <section class="parallax-section">
         <div class="parallax-overlay"></div>
         <div class="container parallax-content">
-            <h2 class="fade-up">A Legacy in Every Pour</h2>
-            <p class="fade-up" style="max-width: 700px; margin: 20px auto 40px; font-size: 1.3rem;">From the ancient
-                halls of kings to your glass today, mead is the world's oldest fermented beverage. We honor that
-                heritage with modern craftsmanship.</p>
-            <a href="about.html" class="btn btn-primary fade-up">Our Story</a>
+            <div class="section-header text-center text-white fade-up">
+                <span class="section-pre-title" style="color: var(--accent) !important;">Our Heritage</span>
+                <h2 class="section-title text-white">A Legacy in Every Pour</h2>
+                <p class="section-description">From the ancient halls of kings to your glass today, mead is the world's
+                    oldest fermented beverage. We honor that heritage with modern craftsmanship.</p>
+            </div>
+            <a href="about.html" class="btn btn-primary fade-up mt-4">Our Story</a>
         </div>
     </section>
 
     <!-- Tasting Room Call to Action -->
     <section class="section-padding">
         <div class="container">
-            <div class="row align-items-center">
+            <div class="row align-items-center justify-content-between">
                 <div class="col-lg-5 mb-5 mb-lg-0">
-                    <img src="https://images.unsplash.com/photo-1578911373434-0cb395d2cbfb?auto=format&fit=crop&q=80&w=1200"
-                        alt="Tasting Room" class="rounded scale-in shadow-sm" style="box-shadow: 15px 15px 0 var(--accent); width: 90%; margin: auto;">
+                    <div class="cta-image-wrapper fade-up">
+                        <img src="https://images.unsplash.com/photo-1578911373434-0cb395d2cbfb?auto=format&fit=crop&q=80&w=1200"
+                            alt="Tasting Room" class="cta-image">
+                    </div>
                 </div>
-                <div class="col-lg-6 offset-lg-1">
-                    <h2 class="fade-up" style="font-size: 3rem;">Visit the Tasting Room</h2>
-                    <p class="fade-up my-4">Join us in our warm, wood-firelit tasting room for a flight of our latest
-                        releases. Learn about the nuances of different honey varietals and the fermentation process from
-                        our master mead-makers.</p>
+                <div class="col-lg-6">
+                    <div class="section-header fade-up">
+                        <span class="section-pre-title">Experience</span>
+                        <h2 class="section-title">Visit the Tasting Room</h2>
+                        <p class="section-description">Join us in our warm, wood-firelit tasting room for a flight of
+                            our latest releases. Learn about the nuances of different honey varietals and the
+                            fermentation process from our master mead-makers.</p>
+                    </div>
                     <ul class="fade-up mb-4" style="list-style: none; padding: 0;">
                         <li class="mb-2"><i class="fas fa-check color-accent me-2"></i> Guided Flights of 5 Meads</li>
                         <li class="mb-2"><i class="fas fa-check color-accent me-2"></i> Local Cheese & Charcuterie
@@ -329,23 +350,21 @@
     <!-- Membership Club Promo -->
     <section class="section-padding" style="background-color: var(--surface);">
         <div class="container">
-            <div class="row align-items-center flex-row-reverse">
-                <div class="col-lg-6 mb-5 mb-lg-0 text-center">
-                    <div class="position-relative d-inline-block">
+            <div class="row align-items-center justify-content-between flex-row-reverse">
+                <div class="col-lg-5 mb-5 mb-lg-0">
+                    <div class="cta-image-wrapper fade-up">
                         <img src="https://images.unsplash.com/photo-1528823872057-9c018a7a7553?auto=format&fit=crop&q=80&w=800"
-                            alt="Membership Club" class="rounded-circle scale-in"
-                            style="width: 100%; max-width: 450px; border: 15px solid var(--background); box-shadow: var(--shadow); object-fit: cover; aspect-ratio: 1/1;">
+                            alt="Membership Club" class="cta-image">
                     </div>
                 </div>
-                <div class="col-lg-6 pe-lg-5">
-                    <div class="d-flex align-items-center mb-3 fade-up">
-                        <span class="badge text-white px-3 py-2 text-uppercase"
-                            style="background: var(--accent); letter-spacing: 1px;">Exclusive Access</span>
+                <div class="col-lg-6">
+                    <div class="section-header fade-up">
+                        <span class="section-pre-title">Exclusive Access</span>
+                        <h2 class="section-title">Join The Nectar Club</h2>
+                        <p class="section-description">Elevate your mead experience. As a Nectar Club member, you
+                            receive quarterly shipments of our most limited reserves, early access to new releases, and
+                            complimentary tastings in our taproom.</p>
                     </div>
-                    <h2 class="fade-up mb-4" style="font-size: 3rem;">Join The Nectar Club</h2>
-                    <p class="fade-up mb-5 text-muted" style="font-size: 1.1rem; line-height: 1.8;">Elevate your mead
-                        experience. As a Nectar Club member, you receive quarterly shipments of our most limited
-                        reserves, early access to new releases, and complimentary tastings in our taproom.</p>
 
                     <div class="d-flex flex-column gap-4 mb-5 fade-up">
                         <div class="d-flex align-items-center">
