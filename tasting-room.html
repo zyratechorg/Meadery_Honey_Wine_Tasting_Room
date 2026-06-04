@@ -12,8 +12,6 @@
     <link rel="stylesheet" href="assets/css/animations.css">
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
     <style>
-
-
         .experience-card {
             border: none;
             background: var(--surface);
@@ -21,6 +19,9 @@
             overflow: hidden;
             box-shadow: var(--shadow);
             transition: var(--transition);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
         }
 
         .experience-card:hover {
@@ -33,12 +34,43 @@
             object-fit: cover;
         }
 
+        .experience-card-body {
+            padding: 30px 30px 50px 30px !important;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .experience-card-body p {
+            flex-grow: 1;
+            margin-bottom: 20px;
+        }
+
         .booking-container {
             background: var(--surface);
             padding: 50px;
             border-radius: 20px;
             border: 1px solid var(--border);
             box-shadow: var(--shadow);
+        }
+
+        @media (max-width: 768px) {
+            .experience-card {
+                margin-bottom: 30px;
+            }
+            .experience-card-body {
+                padding: 20px 20px 40px 20px !important;
+            }
+            .experience-card-body h3 {
+                font-size: 1.25rem;
+            }
+            .experience-card .btn {
+                padding: 8px 16px;
+                font-size: 0.8rem;
+            }
+            .booking-container {
+                padding: 30px 20px;
+            }
         }
     </style>
 </head>
@@ -108,7 +140,8 @@
             <button class="mobile-action-btn rtl-toggle">
                 RTL
             </button>
-            <a href="signup.html" class="mobile-action-btn" style="background: var(--primary); color: white; border-color: var(--primary);">
+            <a href="signup.html" class="mobile-action-btn"
+                style="background: var(--primary); color: white; border-color: var(--primary);">
                 Signup
             </a>
         </div>
@@ -126,14 +159,15 @@
             <div class="section-header text-center fade-up">
                 <span class="section-pre-title">Tasting Flights</span>
                 <h2 class="section-title">Curated Tasting Experiences</h2>
-                <p class="section-description">Choose the journey that suits your palate. All tastings include a guided narrative by our mead experts.</p>
+                <p class="section-description">Choose the journey that suits your palate. All tastings include a guided
+                    narrative by our mead experts.</p>
             </div>
             <div class="row g-4 justify-content-center">
                 <div class="col-lg-4 col-md-6">
                     <div class="experience-card fade-up">
                         <img src="https://images.unsplash.com/photo-1547595628-c61a29f496f0?auto=format&fit=crop&q=80&w=600"
                             alt="Flight" class="experience-img">
-                        <div class="p-4">
+                        <div class="experience-card-body">
                             <h3>The Flight of Discovery</h3>
                             <p class="text-muted">A perfect introduction. Enjoy 5 seasonal meads ranging from dry to
                                 sweet.</p>
@@ -148,7 +182,7 @@
                     <div class="experience-card fade-up">
                         <img src="https://images.unsplash.com/photo-1473973266408-ed4e27abdd47?auto=format&fit=crop&q=80&w=600"
                             alt="Cellar" class="experience-img">
-                        <div class="p-4">
+                        <div class="experience-card-body">
                             <h3>The Master's Reserve</h3>
                             <p class="text-muted">A deep dive into our cellar. Taste limited releases and vertical
                                 vintages.</p>
@@ -163,7 +197,7 @@
                     <div class="experience-card fade-up">
                         <img src="https://images.unsplash.com/photo-1510626176961-4b57d4fbad03?auto=format&fit=crop&q=80&w=600"
                             alt="Pairing" class="experience-img">
-                        <div class="p-4">
+                        <div class="experience-card-body">
                             <h3>Honey & Hearth Pairing</h3>
                             <p class="text-muted">A culinary exploration. 4 premium meads paired with local artisan
                                 cheeses.</p>
@@ -278,8 +312,8 @@
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    
-    
+
+
     <script src="assets/js/animations.js"></script>
     <script src="assets/js/main.js"></script>
 </body>

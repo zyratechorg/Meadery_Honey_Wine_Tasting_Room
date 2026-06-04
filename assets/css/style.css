@@ -256,7 +256,11 @@ img {
 .nav-right {
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 16px;
+}
+
+.nav-right > * {
+    margin: 0 !important;
 }
 
 /* Buttons */
@@ -457,7 +461,6 @@ footer {
     transition: var(--transition);
     min-width: 45px;
     height: 38px;
-    margin: 0 8px;
 }
 
 .theme-toggle:hover, .rtl-toggle:hover {
@@ -655,6 +658,24 @@ footer {
     margin-top: 3rem;
     padding-right: calc(0.5 * 3rem);
     padding-left: calc(0.5 * 3rem);
+}
+
+.row.g-4, .row.gy-4 {
+    margin-top: calc(-1 * 1.5rem);
+}
+
+.row.g-4 > *, .row.gy-4 > * {
+    margin-top: 1.5rem;
+}
+
+.row.g-4, .row.gx-4 {
+    margin-right: calc(-0.5 * 1.5rem);
+    margin-left: calc(-0.5 * 1.5rem);
+}
+
+.row.g-4 > *, .row.gx-4 > * {
+    padding-right: calc(0.5 * 1.5rem);
+    padding-left: calc(0.5 * 1.5rem);
 }
 
 /* Page Headers */
@@ -1378,4 +1399,43 @@ footer {
     background: var(--accent);
     color: white;
     border-color: var(--accent);
+}
+
+/* Bulletproof styles for Tasting Room experience cards */
+.experience-card {
+    height: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+.experience-card > div {
+    padding: 30px 30px 50px 30px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    flex-grow: 1 !important;
+}
+
+.experience-card > div p {
+    flex-grow: 1 !important;
+    margin-bottom: 20px !important;
+}
+
+.experience-card .btn {
+    align-self: flex-start;
+}
+
+@media (max-width: 768px) {
+    .experience-card {
+        margin-bottom: 30px !important;
+    }
+    .experience-card > div {
+        padding: 20px 20px 40px 20px !important;
+    }
+    .experience-card > div h3 {
+        font-size: 1.25rem !important;
+    }
+    .experience-card .btn {
+        padding: 8px 16px !important;
+        font-size: 0.8rem !important;
+    }
 }
