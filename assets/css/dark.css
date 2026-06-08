@@ -108,3 +108,18 @@ body.dark-mode .divider::before,
 body.dark-mode .divider::after {
     border-color: #44403C;
 }
+
+/* Auth Page Toggles visibility improvements (dark mode overrides) */
+body.dark-mode .auth-container .theme-toggle,
+body.dark-mode .auth-container .rtl-toggle {
+    color: #FBBF24;
+    border-color: rgba(251, 191, 36, 0.3);
+    background: rgba(251, 191, 36, 0.08);
+}
+
+body.dark-mode .auth-container .theme-toggle:hover,
+body.dark-mode .auth-container .rtl-toggle:hover {
+    background: #FBBF24;
+    color: #1C1917;
+    border-color: #FBBF24;
+}
